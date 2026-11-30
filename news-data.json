@@ -1,11 +1,35 @@
 {
-  "generated": "2026-11-29T03:51:14.064Z",
+  "generated": "2026-11-30T04:22:20.501Z",
   "sources": [
     "Amanz",
     "SoyaCincau",
     "GSMArena"
   ],
   "bm": [
+    {
+      "title": "WhatsApp Berkongsi Lebih Banyak Butiran Mengenai Travel eSIM",
+      "link": "https://cms.amanz.my/2026590367/",
+      "excerpt": "WhatsApp kini mendedahkan lebih banyak butiran mengenai Travel eSIM. Ciri ini membolehkan pengguna membeli dan memasang eSIM terus dalam aplikasi, sekali gus memudahkan akses…",
+      "source": "Amanz",
+      "lang": "bm",
+      "published": "2026-11-30T04:22:13.000Z"
+    },
+    {
+      "title": "Telegram Keluarkan Amaran Sekuriti Untuk Pengguna iPhone Menggunakan Versi iOS Lama",
+      "link": "https://cms.amanz.my/2026590358/",
+      "excerpt": "Telegram, platform permesejan popular kini telah mengeluarkan amaran sekuriti untuk para pengguna iPhone yang menjalankan sistem operasi iOS versi lama. Melalui amaran yang…",
+      "source": "Amanz",
+      "lang": "bm",
+      "published": "2026-11-30T03:46:46.000Z"
+    },
+    {
+      "title": "Samsung Dijangka Pertontonkan Robot Berbentuk Manusia Seawal Januari 2027",
+      "link": "https://cms.amanz.my/2026590353/",
+      "excerpt": "Samsung kini dilaporkan telah pun memperlihatkan robot berbentuk manusia mereka kepada ahli lembaga pengarah, dan menyasarkan untuk mempertontonkan robot berkenaan kepada umum…",
+      "source": "Amanz",
+      "lang": "bm",
+      "published": "2026-11-29T15:24:52.000Z"
+    },
     {
       "title": "Anda Kini Boleh Menyemak Tempahan Rembayung Menerusi Akaun Rasmi Threads",
       "link": "https://cms.amanz.my/2026590307/",
@@ -77,33 +101,81 @@
       "source": "Amanz",
       "lang": "bm",
       "published": "2026-11-26T03:09:34.000Z"
-    },
-    {
-      "title": "Rekaan Penuh Nothing Ear (Note) Diperlihatkan Menjelang Pelancaran Rasmi",
-      "link": "https://cms.amanz.my/2026590042/",
-      "excerpt": "Nothing akhirnya mendedahkan reka bentuk penuh Ear (Note) menerusi video rasmi terbaharunya. Tumpuan utama sudah semestinya terarah kepada pod pengecasan yang berbeza daripada…",
-      "source": "Amanz",
-      "lang": "bm",
-      "published": "2026-11-26T02:26:52.000Z"
-    },
-    {
-      "title": "Huawei Watch Air Dilancarkan Dengan Rekaan Nipis Dan Bateri Hingga 5 Hari",
-      "link": "https://cms.amanz.my/2026590017/",
-      "excerpt": "Huawei Watch Air ialah jam tangan pintar premium baharu Huawei yang menampilkan reka bentuk nipis dan ciri kesihatan yang lebih menyeluruh. Ia hanya setebal 6.9 mm dan seberat 27…",
-      "source": "Amanz",
-      "lang": "bm",
-      "published": "2026-11-25T14:49:15.000Z"
-    },
-    {
-      "title": "Platform Awanan Tentera Udara Amerika Syarikat Digodam",
-      "link": "https://cms.amanz.my/2026590350/",
-      "excerpt": "Cloud One, platform setempat untuk keperluan awanan Tentera Udara Amerika Syarikat (USAF) telah digodam menurut laporan Reuters yang memetik beberapa sumber dalaman. Sistem Cloud…",
-      "source": "Amanz",
-      "lang": "bm",
-      "published": "2026-11-28T12:56:39.000Z"
     }
   ],
   "en": [
+    {
+      "title": "More details about WhatsApp's Travel eSIM feature surface",
+      "link": "https://www.gsmarena.com/whatsapp_travel_esim_feature_detailed-news-75688.php",
+      "excerpt": "WhatsApp recently announced its Travel eSIM feature to make it easier for users to buy and install an eSIM while traveling internationally. WhatsApp hasn't detailed the process…",
+      "source": "GSMArena",
+      "lang": "en",
+      "published": "2026-11-30T03:02:02.000Z"
+    },
+    {
+      "title": "Samsung Galaxy S25 series faces a sales ban in the US",
+      "link": "https://www.gsmarena.com/samsung_galaxy_s25_series_faces_a_sales_ban_in_the_us-news-75689.php",
+      "excerpt": "According to a recent ruling by the International Trade Commission (ITC), Samsung's Galaxy S25 series could potentially face a sales ban. The ban, of course, exempts units that…",
+      "source": "GSMArena",
+      "lang": "en",
+      "published": "2026-11-30T00:02:02.000Z"
+    },
+    {
+      "title": "Motorola Edge 70 Neo, Honor 700 series arrive, Week 48 in review",
+      "link": "https://www.gsmarena.com/motorola_edge_70_neo_honor_700_series_arrive_week_48_in_review-news-75675.php",
+      "excerpt": "Motorola announced the Edge 70 Neo this week. The phone abandons the compact form factor of its predecessor in favor of a 6.8-inch 144Hz AMOLED display and a much larger 7,000mAh…",
+      "source": "GSMArena",
+      "lang": "en",
+      "published": "2026-11-29T21:01:02.000Z"
+    },
+    {
+      "title": "What was the best phone of 2026? Vote for your favorites",
+      "link": "https://www.gsmarena.com/what_was_the_best_phone_of_2026_vote_for_your_favorites-news-75635.php",
+      "excerpt": "We handed out the GSMArena End-of-Year Awards – we selected the best phones in multiple categories based on our experiences while reviewing them and our expert panel of judges…",
+      "source": "GSMArena",
+      "lang": "en",
+      "published": "2026-11-29T18:02:02.000Z"
+    },
+    {
+      "title": "Deal: Save big on the Google Pixel 11 Pro Fold during Black Friday at Amazon UK",
+      "link": "https://www.gsmarena.com/deal_save_big_on_the_google_pixel_11_pro_fold_during_black_friday_at_amazon_uk-news-75683.php",
+      "excerpt": "Google’s Pixel foldables may not be the most sought after foldable phones in the market, but they’re a good buy when discounted. The latest Pixel 11 Pro Fold is a premium foldable…",
+      "source": "GSMArena",
+      "lang": "en",
+      "published": "2026-11-29T15:03:02.000Z"
+    },
+    {
+      "title": "Samsung Galaxy A58's chipset leaks",
+      "link": "https://www.gsmarena.com/samsung_galaxy_a58s_chipset_leaks-news-75680.php",
+      "excerpt": "A few days ago a rumor told us to expect the Galaxy A58 to launch with the same exact cameras as its predecessor, and now a new rumor claims this will also be the case with the…",
+      "source": "GSMArena",
+      "lang": "en",
+      "published": "2026-11-29T12:02:02.000Z"
+    },
+    {
+      "title": "Weekly poll results: Xiaomi 18 Pro support surges, Xiaomi 18 Pro Max loses ground",
+      "link": "https://www.gsmarena.com/weekly_poll_results_xiaomi_18_pro_support_surges_xiaomi_18_pro_max_loses_ground-news-75658.php",
+      "excerpt": "Last week, we asked you what you think of the Xiaomi 18 Pro and the 18 Pro Max. That was the second time we had asked you about these two phones – the first time was after their…",
+      "source": "GSMArena",
+      "lang": "en",
+      "published": "2026-11-29T09:04:02.000Z"
+    },
+    {
+      "title": "Deal: Galaxy S26+ receives a big price cut on Amazon UK for Black Friday",
+      "link": "https://www.gsmarena.com/deal_galaxy_s26_receives_a_big_price_cut_on_amazon_uk_for_black_friday-news-75676.php",
+      "excerpt": "Samsung’s Galaxy S26+ sits between the base Galaxy S26 and the top-end Galaxy S26 Ultra. It offers a larger display and battery than the S26, while featuring the same triple-rear…",
+      "source": "GSMArena",
+      "lang": "en",
+      "published": "2026-11-29T06:02:02.000Z"
+    },
+    {
+      "title": "Petronas KLIA 2: The first BYD Flash Charging Hub in Malaysia?",
+      "link": "https://soyacincau.com/2026/11/29/petronas-klia-2-the-1st-byd-flash-charging-hub-malaysia/",
+      "excerpt": "We have spotted six BYD Flash Charging poles being installed at Petronas KLIA 2 in Sepang – potentially making it the very first BYD Flash Charging Hub in Malaysia. The ultra-fast…",
+      "source": "SoyaCincau",
+      "lang": "en",
+      "published": "2026-11-29T04:32:34.000Z"
+    },
     {
       "title": "Realme 17 Ultra's specs and image surface",
       "link": "https://www.gsmarena.com/realme_17_ultra_specs_design-news-75684.php",
@@ -127,78 +199,6 @@
       "source": "GSMArena",
       "lang": "en",
       "published": "2026-11-28T21:09:02.000Z"
-    },
-    {
-      "title": "Report: Apple to offer the iPhone 20 Pro in a special ceramic version",
-      "link": "https://www.gsmarena.com/report_apple_to_offer_the_iphone_20_pro_in_a_special_ceramic_version-news-75686.php",
-      "excerpt": "According to a tipster on Weibo, Apple is preparing to go all out on the new iPhone 20 Pro. The manufacturer will reportedly delay the release of the standard version once again,…",
-      "source": "GSMArena",
-      "lang": "en",
-      "published": "2026-11-28T18:09:02.000Z"
-    },
-    {
-      "title": "Deal: the Apple AirPods Pro 3 are 40% off, the Samsung Galaxy Buds4 Pro are 32% off",
-      "link": "https://www.gsmarena.com/deal_the_apple_airpods_pro_3_are_40_off_the_samsung_galaxy_buds4_pro_are_32_off-news-75674.php",
-      "excerpt": "The Apple AirPods Pro 3 were a significant upgrade over the Pro 2 with double the ANC performance, deeper bass and longer battery life. The Samsung Galaxy Buds4 Pro come with a…",
-      "source": "GSMArena",
-      "lang": "en",
-      "published": "2026-11-28T15:09:02.000Z"
-    },
-    {
-      "title": "Samsung is working on Vision mode and Auto portrait for its Camera app",
-      "link": "https://www.gsmarena.com/samsung_is_working_on_vision_mode_and_auto_portrait_for_its_camera_app-news-75679.php",
-      "excerpt": "Samsung recently launched the One UI 9.5 beta for the Galaxy S26 series. Today some strings in that software point to two new Camera app features in the works, called Vision mode…",
-      "source": "GSMArena",
-      "lang": "en",
-      "published": "2026-11-28T06:07:02.000Z"
-    },
-    {
-      "title": "The name of OnePlus' next tablet leaks along with its launch date",
-      "link": "https://www.gsmarena.com/the_name_of_oneplus_next_tablet_leaks_along_with_its_launch_date-news-75681.php",
-      "excerpt": "The OnePlus Pad Go 2 was launched in December of last year and now the company is allegedly preparing to unveil a new member of this family. According to a tipster on X, OnePlus…",
-      "source": "GSMArena",
-      "lang": "en",
-      "published": "2026-11-28T03:04:02.000Z"
-    },
-    {
-      "title": "Galaxy S27 Ultra tipped to improve night photography and video",
-      "link": "https://www.gsmarena.com/galaxy_s27_ultra_tipped_to_improve_night_photography_and_video-news-75678.php",
-      "excerpt": "We've already heard that the upcoming Samsung Galaxy S27 Ultra may drop both its 3x telephoto camera and its laser autofocus module. Today a tipster on X claims there's some good…",
-      "source": "GSMArena",
-      "lang": "en",
-      "published": "2026-11-28T00:21:02.000Z"
-    },
-    {
-      "title": "iPhone 18 and iPhone 18e production reportedly delayed again",
-      "link": "https://www.gsmarena.com/iphone_18_and_iphone_18e_production_reportedly_delayed_again-news-75682.php",
-      "excerpt": "Back in mid-October, a tipster on Weibo said the iPhone 18 was scheduled to enter production at the end of November, and that it would launch in March alongside the iPhone 18e.…",
-      "source": "GSMArena",
-      "lang": "en",
-      "published": "2026-11-27T22:39:02.000Z"
-    },
-    {
-      "title": "Apple iPhone 18 Pro Max vs. Google Pixel 11 Pro XL",
-      "link": "https://www.gsmarena.com/iphone_18_pro_max_vs_pixel_11_pro_xl_battery_camera_price_compared-news-75304.php",
-      "excerpt": "Apple's iPhone 18 Pro Max and Google's Pixel 11 Pro XL represent two different approaches to the premium smartphone. Apple's latest flagship brings a powerful new chipset and a…",
-      "source": "GSMArena",
-      "lang": "en",
-      "published": "2026-11-27T20:03:01.000Z"
-    },
-    {
-      "title": "TCL teams up with Rebel in the UK to make a social media-less kids phone",
-      "link": "https://www.gsmarena.com/tcl_teams_up_with_rebel_in_the_uk_to_make_a_social_medialess_kids_phone-news-75672.php",
-      "excerpt": "UK carrier Rebel has partnered with TCL to create the Rebel Phone for Kids, a rebranded TCL K70 5G. But instead of running Android with enabled parental controls, the Rebel Phone…",
-      "source": "GSMArena",
-      "lang": "en",
-      "published": "2026-11-27T18:31:02.000Z"
-    },
-    {
-      "title": "Deal: Amazon increases its Black Friday discounts for the Galaxy S26, S26+ and S26 Ultra",
-      "link": "https://www.gsmarena.com/deal_amazon_increases_its_black_friday_discounts_for_the_galaxy_s26_s26_and_s26_ultra-news-75671.php",
-      "excerpt": "Amazon’s Black Friday week is drawing to a close, but it’s not over yet – the prices for the main Samsung Galaxy S26 trio have dropped even further. Samsung Galaxy S26 Ultra •…",
-      "source": "GSMArena",
-      "lang": "en",
-      "published": "2026-11-27T17:01:02.000Z"
     }
   ]
 }
