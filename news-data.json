@@ -1,11 +1,35 @@
 {
-  "generated": "2026-12-03T22:11:06.306Z",
+  "generated": "2026-12-04T11:35:47.226Z",
   "sources": [
     "Amanz",
     "SoyaCincau",
     "GSMArena"
   ],
   "bm": [
+    {
+      "title": "Nilai Wang Kripto Utama Menjunam Kerana Risau Kriptografi Boleh Dipintas",
+      "link": "https://cms.amanz.my/2026590973/",
+      "excerpt": "Semalam Agensi Keselamatan Negara Amerika Syarikat (NSA) memberikan gesaan supaya sistem kriptografi pasca-kuantum (PQC) mula digunakan oleh semua sistem keselamatan negara AS.…",
+      "source": "Amanz",
+      "lang": "bm",
+      "published": "2026-12-04T10:39:04.000Z"
+    },
+    {
+      "title": "Honor Alpha Experience Store Dibuka Di Sunway Pyramid Dengan Pelbagai Tarikan Menarik",
+      "link": "https://cms.amanz.my/2026590913/",
+      "excerpt": "Honor kini membuka Alpha Store baharunya di Sunway Pyramid. Melaluinya, pengunjung bukan sahaja berpeluang melihat produk terkini jenama itu malah mencuba sendiri pelbagai peranti…",
+      "source": "Amanz",
+      "lang": "bm",
+      "published": "2026-12-04T07:15:49.000Z"
+    },
+    {
+      "title": "Justin Bieber Kini Menjual Fon Telinga Berwayar",
+      "link": "https://cms.amanz.my/2026590895/",
+      "excerpt": "Trend 2026 ialah selebriti kembali menggunakan fon telinga berwayar. Sebab yang diberikan ialah tidak lagi perlu risau mengenai kehabisan bateri atau salah satu putik audio hilang…",
+      "source": "Amanz",
+      "lang": "bm",
+      "published": "2026-12-04T02:31:11.000Z"
+    },
     {
       "title": "Samsung Bakal Mengadakan Acara Khas Menjelang CES 2027",
       "link": "https://cms.amanz.my/2026590872/",
@@ -77,33 +101,73 @@
       "source": "Amanz",
       "lang": "bm",
       "published": "2026-12-02T10:03:28.000Z"
-    },
-    {
-      "title": "Jensen Huang Akhirnya Mengaku Cip NVIDIA Telah Dilencongkan Ke China",
-      "link": "https://cms.amanz.my/2026590703/",
-      "excerpt": "Jensen Huang, akhirnya mengakui di bawah sumpah bahawa sebahagian cip kecerdasan buatan (AI) NVIDIA telah dilencongkan ke China menurut laporan Bloomberg. Ini kali pertama NVIDIA…",
-      "source": "Amanz",
-      "lang": "bm",
-      "published": "2026-12-02T09:31:25.000Z"
-    },
-    {
-      "title": "Intel Mengesahkan Siri Cip Pemprosesan Core Ultra 4 Akan Tiba Tidak Lama Lagi",
-      "link": "https://cms.amanz.my/2026590633/",
-      "excerpt": "Seperti yang sedia maklum, Intel dijangka akan memperkenalkan siri cip pemprosesan Intel Nova Lake mereka pada awal tahun hadapan sewaktu acara CES 2027. Terkini, Intel telah…",
-      "source": "Amanz",
-      "lang": "bm",
-      "published": "2026-12-02T03:56:16.000Z"
-    },
-    {
-      "title": "Cip Mercu Qualcomm Snapdragon Akan Datang Mungkin Membuang Sokongan Memori LPDDR6",
-      "link": "https://cms.amanz.my/2026590584/",
-      "excerpt": "Beberapa bulan lalu, Qualcomm telah mengumumkan cip pemprosesan Snapdragon 8 Elite Gen 6 dan Snapdragon 8 Elite Extreme Gen 6 mereka yang tampil sebagai CPU peranti mudah-alih…",
-      "source": "Amanz",
-      "lang": "bm",
-      "published": "2026-12-01T16:13:23.000Z"
     }
   ],
   "en": [
+    {
+      "title": "itel launches card-sized feature phone Nano Pro with metal frame and Type-C charging",
+      "link": "https://www.gsmarena.com/itel_nano_pro_features_price_sale_date-news-75775.php",
+      "excerpt": "Most of you here may know itel as a smartphone brand, but it also offers feature phones, with the latest addition to the lineup being the Nano Pro. The itel Nano Pro is a…",
+      "source": "GSMArena",
+      "lang": "en",
+      "published": "2026-12-04T10:53:02.000Z"
+    },
+    {
+      "title": "Meta is considering a smartphone as part of its Muse hardware plans",
+      "link": "https://www.gsmarena.com/meta_is_considering_a_smartphone_as_part_of_its_muse_hardware_plans-news-75767.php",
+      "excerpt": "Meta has spent years building a computing platform to cut its reliance on Apple and Google, investing heavily in AR and VR, and has shipped increasingly popular smart glasses. But…",
+      "source": "GSMArena",
+      "lang": "en",
+      "published": "2026-12-04T09:14:02.000Z"
+    },
+    {
+      "title": "BYD Flash app goes live in Malaysia: 10 sen per kWh DC charging?",
+      "link": "https://soyacincau.com/2026/12/04/byd-flash-app-live-malaysia/",
+      "excerpt": "The dedicated mobile app for BYD Flash Charging stations is now available in Malaysia through Apple App Store and Google Play Store. Officially called BYD Flash, the new app will…",
+      "source": "SoyaCincau",
+      "lang": "en",
+      "published": "2026-12-04T08:06:06.000Z"
+    },
+    {
+      "title": "Xiaomi 18 reportedly isn't coming to India",
+      "link": "https://www.gsmarena.com/xiaomi_18_reportedly_isnt_coming_to_india-news-75769.php",
+      "excerpt": "A few hours ago, Xiaomi officially revealed the design and camera specs for the upcoming Xiaomi 18, which is going to be unveiled in China later this month. It will of course join…",
+      "source": "GSMArena",
+      "lang": "en",
+      "published": "2026-12-04T07:07:02.000Z"
+    },
+    {
+      "title": "Samsung Galaxy S27 series prices for Europe leak",
+      "link": "https://www.gsmarena.com/samsung_galaxy_s27_series_specs_and_pricing_details_leak-news-75764.php",
+      "excerpt": "Today a new leak has detailed the rumored specs and Greek prices for Samsung's upcoming Galaxy S27 series. The phones are said to be announced in February and go on sale at the…",
+      "source": "GSMArena",
+      "lang": "en",
+      "published": "2026-12-04T05:02:02.000Z"
+    },
+    {
+      "title": "Alleged OnePlus Turbo 7 appears on Geekbench, reveals its chipset",
+      "link": "https://www.gsmarena.com/alleged_oneplus_turbo_7_appears_on_geekbench_reveals_its_chipset-news-75760.php",
+      "excerpt": "A OnePlus phone with the model number PYN110 has appeared in the Geekbench online database today, and the device is being rumored to be the vanilla Turbo 7. The phone actually…",
+      "source": "GSMArena",
+      "lang": "en",
+      "published": "2026-12-04T04:31:02.000Z"
+    },
+    {
+      "title": "Omdia: wearable market rebounded in Q3, screen-less bands became the next big thing",
+      "link": "https://www.gsmarena.com/omdia_wearable_market_rebounded_in_q3_screenless_bands_became_the_next_big_thing-news-75756.php",
+      "excerpt": "The global wearable market has rebounded, reports Omdia. It had a rough start to the year with flat performance in the first quarter, then a 2% drop in the next quarter. But the…",
+      "source": "GSMArena",
+      "lang": "en",
+      "published": "2026-12-04T03:04:02.000Z"
+    },
+    {
+      "title": "Samsung's PlayConnect helps you stay in touch with gaming friends and game-related news",
+      "link": "https://www.gsmarena.com/samsungs_playconnect_helps_you_stay_in_touch_with_gaming_friends_and_gamerelated_news-news-75763.php",
+      "excerpt": "Samsung announced a brand-new feature that comes with One UI 9.5 and helps gamers stay connected and keep track of new game updates. It's called PlayConnect, although it was…",
+      "source": "GSMArena",
+      "lang": "en",
+      "published": "2026-12-04T00:02:01.000Z"
+    },
     {
       "title": "Leakster: the Galaxy S27 Pro and S27 Ultra will have different versions of Privacy Display",
       "link": "https://www.gsmarena.com/leakster_the_galaxy_s27_pro_and_s27_ultra_will_have_different_versions_of_privacy_display-news-75753.php",
@@ -135,70 +199,6 @@
       "source": "GSMArena",
       "lang": "en",
       "published": "2026-12-03T15:43:02.000Z"
-    },
-    {
-      "title": "BlueFit lets you book service and pay for tyres, batteries and engine oil via monthly instalments",
-      "link": "https://soyacincau.com/2026/12/03/bluefit-app-book-car-service-pay-monthly-instalments/",
-      "excerpt": "Need to replace your car tyres or battery but don’t want to fork out a huge sum upfront? BlueFit is a digital automotive after-sales platform in Malaysia which lets you book…",
-      "source": "SoyaCincau",
-      "lang": "en",
-      "published": "2026-12-03T15:06:17.000Z"
-    },
-    {
-      "title": "Apple faces iPhone Duo screen and repair parts shortages, says Gurman",
-      "link": "https://www.gsmarena.com/apple_faces_iphone_duo_screen_and_repair_parts_shortages_says_gurman-news-75752.php",
-      "excerpt": "According to a new report by Bloomberg's Mark Gurman, Apple retail stores are facing shortages of repair parts for the iPhone Duo, including replacement screens. Since its launch,…",
-      "source": "GSMArena",
-      "lang": "en",
-      "published": "2026-12-03T14:41:02.000Z"
-    },
-    {
-      "title": "Samsung sets the date for its next big TV reveal: The First Look starts two days before CES",
-      "link": "https://www.gsmarena.com/samsung_sets_the_date_for_its_next_big_tv_reveal_the_first_looks_starts_two_days_before_ces-news-75754.php",
-      "excerpt": "Samsung has sent out invites to its next “The First Look” event – it will start with a press conference on January 4, 2027 at Wynn and Encore Las Vegas. Interestingly, this is a…",
-      "source": "GSMArena",
-      "lang": "en",
-      "published": "2026-12-03T13:37:02.000Z"
-    },
-    {
-      "title": "Galaxy S27 Ultra could use in-sensor crop for 3x zoom",
-      "link": "https://www.gsmarena.com/galaxy_s27_ultra_could_use_insensor_crop_for_3x_zoom-news-75749.php",
-      "excerpt": "Over the past few days, new details about the camera setup on Samsung's upcoming flagship, the Galaxy S27 Ultra, have leaked. While recent rumors say that the phone will ditch the…",
-      "source": "GSMArena",
-      "lang": "en",
-      "published": "2026-12-03T12:41:02.000Z"
-    },
-    {
-      "title": "nubia S3 unveiled with a 120Hz screen and 50MP camera",
-      "link": "https://www.gsmarena.com/nubia_s3_features_price_sale_date-news-75750.php",
-      "excerpt": "nubia has unveiled a new sub-$200 5G smartphone called the nubia S3. The nubia S3 is powered by the Unisoc T8300 SoC, paired with 4GB of RAM. It runs Android 16 out of the box and…",
-      "source": "GSMArena",
-      "lang": "en",
-      "published": "2026-12-03T10:42:02.000Z"
-    },
-    {
-      "title": "Huawei’s HarmonyOS 5, 6 and 7 now run on over 103 million devices",
-      "link": "https://soyacincau.com/2026/12/03/huawei-harmonyos-over-103-million-devices-12-million-developers/",
-      "excerpt": "Huawei has reached a major milestone for its homegrown operating system, HarmonyOS, with over 103 million devices now running HarmonyOS 5, 6 and 7. The Chinese tech giant also has…",
-      "source": "SoyaCincau",
-      "lang": "en",
-      "published": "2026-12-03T10:37:14.000Z"
-    },
-    {
-      "title": "vivo X500 series and Watch GT 2 go on sale in India",
-      "link": "https://www.gsmarena.com/vivo_x500_x500_pro_x500_pro_max_watch_gt_2_india_price_sale_date-news-75748.php",
-      "excerpt": "The vivo X500 series smartphones and Watch GT 2, which debuted in India last week, are now on sale in the country through vivo's Indian website, Amazon.in, Flipkart (X500 series…",
-      "source": "GSMArena",
-      "lang": "en",
-      "published": "2026-12-03T08:39:02.000Z"
-    },
-    {
-      "title": "Fully bezel-less design unlikely for the 20th-anniversary iPhone, new rumor says",
-      "link": "https://www.gsmarena.com/fully_bezelless_design_unlikely_for_the_20thanniversary_iphone_new_rumor_says-news-75746.php",
-      "excerpt": "Apple has long been rumored to be planning a major redesign for its 20th-anniversary iPhone next year, with the iPhone 20 Pro models expected to get a four-sided curved display…",
-      "source": "GSMArena",
-      "lang": "en",
-      "published": "2026-12-03T07:40:02.000Z"
     }
   ]
 }
