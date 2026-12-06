@@ -1,11 +1,27 @@
 {
-  "generated": "2026-12-05T04:34:00.023Z",
+  "generated": "2026-12-06T04:07:07.177Z",
   "sources": [
     "Amanz",
     "SoyaCincau",
     "GSMArena"
   ],
   "bm": [
+    {
+      "title": "Google Mula Menawarkan Android 18 Beta 1 – Untuk Telefon Pixel",
+      "link": "https://cms.amanz.my/2026591018/",
+      "excerpt": "Google kini bergerak pantas dalam pembangunan sistem operasi Android, dan telah mula menawarkan Android 18 Beta 1 kepada para pengguna peranti Pixel. Dengan pengenalan awal ini…",
+      "source": "Amanz",
+      "lang": "bm",
+      "published": "2026-12-05T16:34:45.000Z"
+    },
+    {
+      "title": "Oppo Watch 5 Dilancarkan Di Malaysia Pada Harga Bermula RM599",
+      "link": "https://cms.amanz.my/2026591007/",
+      "excerpt": "Oppo Watch 5 kini dilancarkan secara rasmi di Malaysia. Jam tangan pintar ini hadir dengan pelbagai ciri kesihatan, kecergasan serta fungsi pintar untuk kegunaan seharian. Antara…",
+      "source": "Amanz",
+      "lang": "bm",
+      "published": "2026-12-05T12:46:07.000Z"
+    },
     {
       "title": "Nilai Wang Kripto Utama Menjunam Kerana Risau Kriptografi Boleh Dipintas",
       "link": "https://cms.amanz.my/2026590973/",
@@ -85,25 +101,65 @@
       "source": "Amanz",
       "lang": "bm",
       "published": "2026-12-03T03:56:58.000Z"
-    },
-    {
-      "title": "Pandang Pertama Microsoft Surface Laptop Ultra – Platform Pembangunan AI Untuk Bangsawan",
-      "link": "https://cms.amanz.my/2026590694/",
-      "excerpt": "Apabila NVIDIA memperkenalkan platform cip pemprosesan NVIDIA RTX Spark mereka, salah satu komputer riba yang diperkenalkan bersama-samanya ialah Microsoft Surface Laptop Ultra…",
-      "source": "Amanz",
-      "lang": "bm",
-      "published": "2026-12-03T02:25:41.000Z"
-    },
-    {
-      "title": "Insta360 Ace Pro 3 Kini Rasmi Dengan Sistem Lensa Boleh Tukar Dan Sensor Lebih Besar",
-      "link": "https://cms.amanz.my/2026590710/",
-      "excerpt": "Ace Pro 3 diperkenalkan di China sebagai kamera aksi baharu daripada Insta360. Model ini hadir dengan beberapa penambahbaikan termasuk sistem lensa boleh tukar, sistem autofokus…",
-      "source": "Amanz",
-      "lang": "bm",
-      "published": "2026-12-02T10:03:28.000Z"
     }
   ],
   "en": [
+    {
+      "title": "Xiaomi Clip unboxing and hands-on",
+      "link": "https://www.gsmarena.com/xiaomi_clip_handson-news-75762.php",
+      "excerpt": "This is the Xiaomi Clip, a premium entry into the clip-on buds market, which has been growing in popularity of late. They cost a not insignificant €150 and come in four colors -…",
+      "source": "GSMArena",
+      "lang": "en",
+      "published": "2026-12-06T03:07:02.000Z"
+    },
+    {
+      "title": "Nikon releases Z70 APS-C camera with 41MP sensor with 120fps burst capture",
+      "link": "https://www.gsmarena.com/nikon_releases_z70_apsc_camera_with_41mp_sensor_with_120fps_burst_capture-news-75787.php",
+      "excerpt": "Nikon has announced the Z70, the company's latest mirrorless hybrid camera that prioritizes high resolution stills with fast continuous capture, while also including RAW video…",
+      "source": "GSMArena",
+      "lang": "en",
+      "published": "2026-12-05T21:06:02.000Z"
+    },
+    {
+      "title": "Deal: the Samsung Galaxy Z Fold8 is up to $450 off",
+      "link": "https://www.gsmarena.com/deal_the_samsung_galaxy_z_fold8_is_up_to_450_off-news-75783.php",
+      "excerpt": "Amazon’s Black Friday week started with a solid $350 discount for the Samsung Galaxy Z Fold8. A few days later, the discount increased to $400 off for the base 256GB model and…",
+      "source": "GSMArena",
+      "lang": "en",
+      "published": "2026-12-05T18:07:02.000Z"
+    },
+    {
+      "title": "Christmas is early: Google announces Android 18 Beta 1, and it's already available for Pixel devices",
+      "link": "https://www.gsmarena.com/google_android_18_beta_1-news-75792.php",
+      "excerpt": "Google took everyone by surprise by announcing the release of Android 18 Beta 1, internally codenamed \"daifuku.\" Google says this build kicks off its bi-weekly Android 18 Beta…",
+      "source": "GSMArena",
+      "lang": "en",
+      "published": "2026-12-05T12:07:02.000Z"
+    },
+    {
+      "title": "Oppo Watch 5 Malaysia: Ultra-slim smartwatch with 10-day battery priced from RM599",
+      "link": "https://soyacincau.com/2026/12/05/oppo-watch-5-malaysia-launch-price-specs/",
+      "excerpt": "The Oppo Watch 5 is now officially available in Malaysia, offering a slim and lightweight smartwatch with a 3,000-nit AMOLED display and up to 10 days of battery life. The new…",
+      "source": "SoyaCincau",
+      "lang": "en",
+      "published": "2026-12-05T11:17:16.000Z"
+    },
+    {
+      "title": "Oppo Find X10 will get a new color in the UK next week",
+      "link": "https://www.gsmarena.com/oppo_find_x10_olive_green_uk_launch_date-news-75791.php",
+      "excerpt": "The Oppo Find X10 is currently available in the UK in three colors: Glacier Blue, Mist Grey, and Glow Coral. On December 10, the Find X10 will get a new color - Olive Green. Oppo…",
+      "source": "GSMArena",
+      "lang": "en",
+      "published": "2026-12-05T09:07:02.000Z"
+    },
+    {
+      "title": "Deal: the Galaxy S26 Ultra is £460 off and Samsung UK is offering £200 cashback",
+      "link": "https://www.gsmarena.com/deal_the_galaxy_s26_ultra_is_460_off_and_samsung_uk_is_offering_200_cashback-news-75784.php",
+      "excerpt": "The Samsung Galaxy S26 Ultra got a great discount at the start of Amazon UK’s Black Friday week – £490 off the 512GB model. Unfortunately, stock ran out pretty quickly. Now, the…",
+      "source": "GSMArena",
+      "lang": "en",
+      "published": "2026-12-05T06:07:02.000Z"
+    },
     {
       "title": "Huawei's wide Pura flagship said to feature dual periscope cameras",
       "link": "https://www.gsmarena.com/huaweis_wide_pura_flagship_said_to_feature_dual_periscope_cameras-news-75780.php",
@@ -143,62 +199,6 @@
       "source": "GSMArena",
       "lang": "en",
       "published": "2026-12-04T19:21:02.000Z"
-    },
-    {
-      "title": "A fifth of all iOS apps are now optimized for the iPhone Duo",
-      "link": "https://www.gsmarena.com/a_fifth_of_all_ios_apps_are_now_optimized_for_the_iphone_duo-news-75772.php",
-      "excerpt": "Apple just hit another milestone in its iPhone Duo app optimization push. Just two weeks ago we got confirmation that 200,000 apps were ready to take advantage of the foldable…",
-      "source": "GSMArena",
-      "lang": "en",
-      "published": "2026-12-04T17:54:02.000Z"
-    },
-    {
-      "title": "Qualcomm is working on a dedicated AI chip for phones and tablets, here's when it's coming",
-      "link": "https://www.gsmarena.com/qualcomm_is_working_on_a_dedicated_ai_chip_for_phones_and_tablets_heres_when_its_coming-news-75776.php",
-      "excerpt": "Qualcomm's Snapdragon 8 Elite Extreme Gen 6 chipset, which debuted in September, already puts a lot of emphasis on on-device AI. Now the company's CEO, Cristiano Amon, has…",
-      "source": "GSMArena",
-      "lang": "en",
-      "published": "2026-12-04T16:33:02.000Z"
-    },
-    {
-      "title": "Is this the first Proton e.MAS CAS EV charging hub?",
-      "link": "https://soyacincau.com/2026/12/04/proton-emas-cas-ev-charging-hub-bamboo-hills/",
-      "excerpt": "Back in August, Pro-Net announced plans to deploy Proton e.MAS-branded EV charging stations in partnership with ChargEV, DC Handal, and JomCharge. Although the initial rollout was…",
-      "source": "SoyaCincau",
-      "lang": "en",
-      "published": "2026-12-04T14:26:17.000Z"
-    },
-    {
-      "title": "Xiaomi 18 seemingly shows up on Geekbench confirming its chipset",
-      "link": "https://www.gsmarena.com/xiaomi_18_seemingly_shows_up_on_geekbench_confirming_its_chipset-news-75773.php",
-      "excerpt": "Xiaomi revealed the design and camera specs of the upcoming Xiaomi 18 yesterday, and confirmed it will be unveiled in China later this month. Today a device with the model number…",
-      "source": "GSMArena",
-      "lang": "en",
-      "published": "2026-12-04T14:06:02.000Z"
-    },
-    {
-      "title": "vivo S70 series launch date is now official",
-      "link": "https://www.gsmarena.com/vivo_s70_series_launch_date_is_now_official-news-75774.php",
-      "excerpt": "vivo has confirmed the launch date of its S70 series in China, following the opening of blind pre-orders late last month. The company also shared a short teaser video on its…",
-      "source": "GSMArena",
-      "lang": "en",
-      "published": "2026-12-04T13:01:03.000Z"
-    },
-    {
-      "title": "iPhone 20 Pro may get a 3D-printed titanium mid-frame",
-      "link": "https://www.gsmarena.com/iphone_20_pro_may_get_a_3dprinted_titanium_midframe-news-75768.php",
-      "excerpt": "We've already heard that Apple may be bringing titanium back for its 20th-anniversary iPhone 20 Pro models, after switching to aluminum for the iPhone 17 Pro and iPhone 18 Pro.…",
-      "source": "GSMArena",
-      "lang": "en",
-      "published": "2026-12-04T11:56:02.000Z"
-    },
-    {
-      "title": "itel launches card-sized feature phone Nano Pro with metal frame and Type-C charging",
-      "link": "https://www.gsmarena.com/itel_nano_pro_features_price_sale_date-news-75775.php",
-      "excerpt": "Most of you here may know itel as a smartphone brand, but it also offers feature phones, with the latest addition to the lineup being the Nano Pro. The itel Nano Pro is a…",
-      "source": "GSMArena",
-      "lang": "en",
-      "published": "2026-12-04T10:53:02.000Z"
     }
   ]
 }
