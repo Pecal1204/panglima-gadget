@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T10:14:21.785Z",
+  "generated": "2026-12-17T03:22:40.471Z",
   "sources": [
     "Amanz",
     "SoyaCincau",
@@ -87,23 +87,79 @@
       "published": "2026-12-15T03:13:20.000Z"
     },
     {
-      "title": "Ulasan Apple iPhone Duo – Ada Ruang Untuk Penambahbaikan",
-      "link": "https://cms.amanz.my/2026588123/",
-      "excerpt": "Peranti lipat pertama Android muncul pada tahun 2019 dengan peminat Apple mendambakan peranti dengan rekaan sama untuk sekian lama. Selepas hampir 7 tahun, akhirnya iPhone Duo…",
+      "title": "Aktiviti Merekrut Askar Asing Oleh Rusia Menggunakan AI Dikesan Anthropic, OpenAI dan Meta",
+      "link": "https://cms.amanz.my/2026592425/",
+      "excerpt": "Kecerdasan buatan (AI) di tangan orang yang ahli menghasilkan sistem mengesan kanser, ramalan taufan jauh lebih awal dan mencipta sistem mengurangkan impak kesan rumah hijau.…",
       "source": "Amanz",
       "lang": "bm",
-      "published": "2026-12-15T02:32:45.000Z"
+      "published": "2026-12-17T03:21:06.000Z"
     },
     {
-      "title": "Apple Kini Menyertakan Langganan Apple TV dan Apple Arcade Bersama iCloud+ Untuk Pengguna Malaysia – Serendah RM3.90 Sebulan",
-      "link": "https://cms.amanz.my/2026592131/",
-      "excerpt": "Apple kini telah mula memakllumkan para pengguna tempatan, dimana pelan langganan iCloud+ yang sebelum ini khusus untuk storan, kini turut menyertakan bersama langganan dan akses…",
+      "title": "Adobe Kini Membolehkan Anda Mematikan Ciri Janaan AI Pada Photoshop dan Lightroom",
+      "link": "https://cms.amanz.my/2026592443/",
+      "excerpt": "Adobe kini telah mula memperkenalkan sebuah ciri baharu pada aplikasi Lightroom dan juga Photoshop, yang membolehkan para pengguna untuk mematikan ciri janaan AI pada aplikasi…",
       "source": "Amanz",
       "lang": "bm",
-      "published": "2026-12-15T02:29:44.000Z"
+      "published": "2026-12-17T00:17:55.000Z"
     }
   ],
   "en": [
+    {
+      "title": "Check out the iQOO 16s' camera samples",
+      "link": "https://www.gsmarena.com/iqoo_16s_camera_samples-news-75933.php",
+      "excerpt": "The iQOO 16s, unveiled last week, will debut in India on January 7 alongside the iQOO 16. The iQOO 16s is powered by the Snapdragon 8s Gen 4 SoC and features four cameras - a 32MP…",
+      "source": "GSMArena",
+      "lang": "en",
+      "published": "2026-12-17T02:09:02.000Z"
+    },
+    {
+      "title": "Huawei's Nova 17 SE tipped to pack a massive 10,000mAh battery",
+      "link": "https://www.gsmarena.com/huaweis_nova_17_se_tipped_to_pack_a_massive_10000mah_battery-news-75939.php",
+      "excerpt": "New details about Huawei's upcoming Nova 17 series have surfaced online. A leak suggests that the lineup will consist of three models. Huawei recently launched the Nova 16 SE in…",
+      "source": "GSMArena",
+      "lang": "en",
+      "published": "2026-12-17T00:11:02.000Z"
+    },
+    {
+      "title": "ChargEV and DC Handal One EV Pass: RM0.99/kWh membership plan from RM19.90 per month",
+      "link": "https://soyacincau.com/2026/12/17/chargev-and-dc-handal-one-ev-pass-membership-plan/",
+      "excerpt": "If you rely on public EV chargers a lot, here’s an interesting EV charging membership plan that can lower your EV charging cost. ChargEV and DC Handal have jointly introduced One…",
+      "source": "SoyaCincau",
+      "lang": "en",
+      "published": "2026-12-16T23:22:58.000Z"
+    },
+    {
+      "title": "Galaxy S27 Ultra's camera bump now has its exact measurements outed",
+      "link": "https://www.gsmarena.com/galaxy_s27_ultras_camera_bump_now_has_its_exact_measurements_outed-news-75935.php",
+      "excerpt": "Yesterday, we covered the camera bump thickness of the Galaxy S27 Pro, based on a CAD render shared by Ice Universe. Today, the tipster has posted a similar render, this time for…",
+      "source": "GSMArena",
+      "lang": "en",
+      "published": "2026-12-16T22:23:02.000Z"
+    },
+    {
+      "title": "Honor Magic9 Pro Max Lucky Red launches in China with a photography kit",
+      "link": "https://www.gsmarena.com/honor_magic9_pro_max_lucky_red_launches_in_china_with_a_photography_kit-news-75937.php",
+      "excerpt": "Earlier this month, we reported that the Honor Magic9 Pro Max was getting a new color called Lucky Red. Today, Honor officially launched this New Year limited edition at its…",
+      "source": "GSMArena",
+      "lang": "en",
+      "published": "2026-12-16T17:51:03.000Z"
+    },
+    {
+      "title": "UFS 5.0 is named CES Innovation Awards Honoree, Samsung details what makes it so fast",
+      "link": "https://www.gsmarena.com/ufs_50_is_namedces_innovation_awards_honoree_samsung_details_what_makes_it_so_fast-news-75934.php",
+      "excerpt": "Samsung’s UFS 5.0 storage has been named a CES Innovation Awards Honoree ahead of the 2027 tech convention. The new format more than doubles the sequential read and write speeds…",
+      "source": "GSMArena",
+      "lang": "en",
+      "published": "2026-12-16T15:18:02.000Z"
+    },
+    {
+      "title": "HMD Solo 2 renders reveal eerie design",
+      "link": "https://www.gsmarena.com/hmd_solo_2_renders_reveal_eerie_design-news-75926.php",
+      "excerpt": "It seems HMD is working on new Solo-series phone as Evan Blass shared renders for the upcoming Solo 2 on X. If you’re wondering if there even was a Solo 1, technically yes. The…",
+      "source": "GSMArena",
+      "lang": "en",
+      "published": "2026-12-16T11:11:03.000Z"
+    },
     {
       "title": "Boost eWallet temporarily suspended for extra security measures, Boost Bank unaffected",
       "link": "https://soyacincau.com/2026/12/16/boost-ewallet-services-suspended-security-measures/",
@@ -143,62 +199,6 @@
       "source": "GSMArena",
       "lang": "en",
       "published": "2026-12-16T00:11:02.000Z"
-    },
-    {
-      "title": "HomePod mini 2 finally gets new Siri AI",
-      "link": "https://www.gsmarena.com/homepod_mini_2_finally_gets_new_siri_ai-news-75923.php",
-      "excerpt": "Apple's latest software update brings Siri AI to the HomePod mini 2, adding the conversational features announced alongside the speaker's launch in October. The assistant can now…",
-      "source": "GSMArena",
-      "lang": "en",
-      "published": "2026-12-15T22:01:02.000Z"
-    },
-    {
-      "title": "iPhone 20 Pro may get a titanium camera plateau, with ceramic used only on the inside",
-      "link": "https://www.gsmarena.com/iphone_20_pro_may_get_a_titanium_camera_plateau_with_ceramic_used_only_on_the_inside-news-75921.php",
-      "excerpt": "Back in late November, tipster Fixed Focus Digital suggested that Apple would offer the iPhone 20 Pro in a special ceramic version, without saying which part of the phone the…",
-      "source": "GSMArena",
-      "lang": "en",
-      "published": "2026-12-15T20:03:02.000Z"
-    },
-    {
-      "title": "Samsung may be putting its paid Galaxy AI Premium plan on hold",
-      "link": "https://www.gsmarena.com/samsung_may_be_putting_its_paid_galaxy_ai_premium_plan_on_hold-news-75920.php",
-      "excerpt": "Samsung has long hinted that some Galaxy AI features would eventually cost money, and back in November a detailed leak laid out its plans for a paid Galaxy AI Premium tier. Now,…",
-      "source": "GSMArena",
-      "lang": "en",
-      "published": "2026-12-15T18:31:02.000Z"
-    },
-    {
-      "title": "Ming-Chi Kuo: OpenAI's first hardware device delayed to Q2",
-      "link": "https://www.gsmarena.com/mingchi_kuo_openais_first_hardware_device_delayed_to_q2-news-75919.php",
-      "excerpt": "Back in February, we got our first set of details on OpenAI’s camera-equipped smart speaker. The report specified that it would be one of the first hardware devices from the…",
-      "source": "GSMArena",
-      "lang": "en",
-      "published": "2026-12-15T17:01:02.000Z"
-    },
-    {
-      "title": "Apple rumored to start mass production of iPhone 18, 18e and Air 2 by the end of March",
-      "link": "https://www.gsmarena.com/apple_rumored_to_start_mass_production_of_iphone_18_18e_and_air_2_by_the_end_of_march-news-75918.php",
-      "excerpt": "Apple’s first order of business for 2027 is to fill out the iPhone 18 generation with the vanilla and affordable “e” models, plus launching the new Air. The three new models are…",
-      "source": "GSMArena",
-      "lang": "en",
-      "published": "2026-12-15T15:47:02.000Z"
-    },
-    {
-      "title": "Infinix Note 70 Pro key specifications leak",
-      "link": "https://www.gsmarena.com/infinix_note_70_pro_key_specifications_leak-news-75917.php",
-      "excerpt": "We got our first look at the Infinix Note 70 Pro last week through a set of leaked live images. Now, the same source has shared the key specifications of the upcoming phone.…",
-      "source": "GSMArena",
-      "lang": "en",
-      "published": "2026-12-15T14:41:02.000Z"
-    },
-    {
-      "title": "The iPhone Duo is now available for immediate in-store pickup",
-      "link": "https://www.gsmarena.com/the_iphone_duo_is_now_available_for_immediate_instore_pickup-news-75916.php",
-      "excerpt": "Apple has solved the supply issue for the iPhone Duo – online purchases can be delivered in a few working days (depending on the region) and will arrive before the holidays. If…",
-      "source": "GSMArena",
-      "lang": "en",
-      "published": "2026-12-15T13:39:02.000Z"
     }
   ]
 }
