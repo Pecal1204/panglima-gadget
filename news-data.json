@@ -1,11 +1,19 @@
 {
-  "generated": "2026-12-19T02:24:27.672Z",
+  "generated": "2026-12-20T02:03:16.778Z",
   "sources": [
     "Amanz",
     "SoyaCincau",
     "GSMArena"
   ],
   "bm": [
+    {
+      "title": "Bank Muamalat Kini Mengehadkan Operasi Perbankan Atas-Talian Antara 6 Pagi Hingga 11:59 Malam",
+      "link": "https://cms.amanz.my/2026592719/",
+      "excerpt": "Selain Boost Bank, kini Bank Muamalat turut mengambil langkah dalam mengehadkan waktu operasi perbankan atas-talian mereka, dalam lebih memastikan keselamatan dan sekuriti…",
+      "source": "Amanz",
+      "lang": "bm",
+      "published": "2026-12-19T15:24:13.000Z"
+    },
     {
       "title": "MKN Menaikkan Tahap Ancaman Siber Negara Daripada Sederhana Ke Waspada",
       "link": "https://cms.amanz.my/2026592708/",
@@ -93,17 +101,65 @@
       "source": "Amanz",
       "lang": "bm",
       "published": "2026-12-17T04:35:19.000Z"
-    },
-    {
-      "title": "Bank Islam : Perkhidmatan BIMB Web Dan BIMB Mobile TIdak Boleh Diakses Buat Sementara Waktu",
-      "link": "https://cms.amanz.my/2026592710/",
-      "excerpt": "Bank Islam kin menjadi perkhidmatan kewangan terbaru yang turut menghadapi gangguan pada perkhidmatan, membuatkan perkhidmatan BIMB Web dan BIMB Mobile tidak boleh diakses buat…",
-      "source": "Amanz",
-      "lang": "bm",
-      "published": "2026-12-19T01:01:42.000Z"
     }
   ],
   "en": [
+    {
+      "title": "Google Pixel 11a makes a surprising appearance in an electronics store in Australia",
+      "link": "https://www.gsmarena.com/google_pixel_11a_makes_a_surprising_appearance_in_an_electronics_store_in_australia-news-75993.php",
+      "excerpt": "A Redditor walked into one of Australia's big electronics retailers, JB Hi-Fi and spotted the upcoming Google Pixel 11a on the interactive phone comparison screens scattered…",
+      "source": "GSMArena",
+      "lang": "en",
+      "published": "2026-12-19T22:21:02.000Z"
+    },
+    {
+      "title": "Deal: the Samsung Galaxy S26 Ultra is under $1,000 again",
+      "link": "https://www.gsmarena.com/deal_the_samsung_galaxy_s26_ultra_is_under_1000_again-news-75976.php",
+      "excerpt": "The Samsung Galaxy S26 Ultra launched at $1,300 for a 12/256GB model and $1,500 for a 12/512GB upgrade. However, component prices forced Samsung to bump those prices up to $1,400…",
+      "source": "GSMArena",
+      "lang": "en",
+      "published": "2026-12-19T19:01:03.000Z"
+    },
+    {
+      "title": "Redmi Turbo 6 Max may not be called that after all",
+      "link": "https://www.gsmarena.com/redmi_turbo_6_max_may_not_be_called_that_after_all-news-75989.php",
+      "excerpt": "The upcoming successor to the Redmi Turbo 5 Max, which launched in January, has had a bunch of details leaked so far, but now there's a possible twist. According to a new post…",
+      "source": "GSMArena",
+      "lang": "en",
+      "published": "2026-12-19T16:09:02.000Z"
+    },
+    {
+      "title": "Tesla Cybercab returns to Malaysia, now on display at Mid Valley Southkey in JB",
+      "link": "https://soyacincau.com/2026/12/19/tesla-cybercab-showcase-mid-valley-soutkey-johor-bahru/",
+      "excerpt": "If you’ve missed the opportunity to check out the Tesla Cybercab during its Malaysian tour in October and November, the fully autonomous EV is back in Malaysia. This time, Tesla…",
+      "source": "SoyaCincau",
+      "lang": "en",
+      "published": "2026-12-19T10:05:53.000Z"
+    },
+    {
+      "title": "FastEV Imperial Hotel Bintulu EV charging station is now live with two 40kW charging bays",
+      "link": "https://soyacincau.com/2026/12/19/fastev-imperial-hotel-bintulu-ev-chargers-live/",
+      "excerpt": "With less than two weeks before the year wraps up, FastEV has added another EV charging station to its rapidly growing network. This time around, Sarawak’s homegrown Charge Point…",
+      "source": "SoyaCincau",
+      "lang": "en",
+      "published": "2026-12-19T09:24:19.000Z"
+    },
+    {
+      "title": "Deal: you can get the Galaxy S26 with a £310 discount and £150 cashback",
+      "link": "https://www.gsmarena.com/deal_you_can_get_the_galaxy_s26_with_a_310_discount_and_150_cashback-news-75979.php",
+      "excerpt": "Earlier this month, we posted about a cashback deal from Samsung UK. That is still live, but not for long – the deal ends on December 22 (Tuesday). You can read more about it on…",
+      "source": "GSMArena",
+      "lang": "en",
+      "published": "2026-12-19T07:08:02.000Z"
+    },
+    {
+      "title": "Redmi Note 18 Pro Max has its battery capacity officially confirmed",
+      "link": "https://www.gsmarena.com/redmi_note_18_pro_max_has_its_battery_capacity_officially_confirmed-news-75987.php",
+      "excerpt": "The Redmi Note 18 series is going to be announced in China on December 22, and ahead of that the brand has already revealed that there will be a Pro Max model in the lineup. Now,…",
+      "source": "GSMArena",
+      "lang": "en",
+      "published": "2026-12-19T04:21:01.000Z"
+    },
     {
       "title": "Honor confirms key details about the upcoming Tablet X10 Note",
       "link": "https://www.gsmarena.com/honor_confirms_key_details_about_the_upcoming_tablet_x10_note-news-75981.php",
@@ -129,14 +185,6 @@
       "published": "2026-12-18T22:51:02.000Z"
     },
     {
-      "title": "Moto Razr Flex pictured next to iPhone Duo, vivo S70 arrives, Week 51 in review",
-      "link": "https://www.gsmarena.com/moto_razr_flex_pictured_next_to_iphone_duo_vivo_s70_arrives_week_51_in_review-news-75985.php",
-      "excerpt": "One week to go before the big two-seven; let's go! Motorola confirmed that its upcoming wide-screen foldable, rumored to be called the Razr Flex 27, will debut on January 6 at CES…",
-      "source": "GSMArena",
-      "lang": "en",
-      "published": "2026-12-18T19:51:02.000Z"
-    },
-    {
       "title": "iQOO is joining the wide screen craze, new rumor claims",
       "link": "https://www.gsmarena.com/iqoo_is_joining_the_wide_screen_craze_new_rumor_claims-news-75988.php",
       "excerpt": "Apple's iPhone Duo started a wide(r) screen trend even months before it was released, thanks to copious amounts of supply chain leaks. And while we've seen a few companies rush to…",
@@ -151,54 +199,6 @@
       "source": "GSMArena",
       "lang": "en",
       "published": "2026-12-18T17:08:03.000Z"
-    },
-    {
-      "title": "itel is bringing a familiar phone case feature to its upcoming Atom series",
-      "link": "https://www.gsmarena.com/itel_is_bringing_a_familiar_phone_case_feature_to_its_upcoming_atom_series-news-75977.php",
-      "excerpt": "A lot of protective phone cases come with air cushion corners that absorb the impact when you drop your phone. Now, itel is bringing that concept to the phone itself with its…",
-      "source": "GSMArena",
-      "lang": "en",
-      "published": "2026-12-18T15:49:02.000Z"
-    },
-    {
-      "title": "Redmi Pad 3 arrives with familiar looks and larger battery",
-      "link": "https://www.gsmarena.com/redmi_pad_3_arrives_with_familiar_looks_and_larger_battery_-news-75974.php",
-      "excerpt": "The latest addition to Xiaomi’s tablet lineup is now official as the Redmi Pad 3 went official in China. This is positioned as a budget offering and is the direct successor to…",
-      "source": "GSMArena",
-      "lang": "en",
-      "published": "2026-12-18T14:41:02.000Z"
-    },
-    {
-      "title": "Honor details key features of the Magic9 Pro Max",
-      "link": "https://www.gsmarena.com/honor_magic9_pro_max_key_features-news-75971.php",
-      "excerpt": "The Honor Magic9 Pro Max made its international debut last month after its September unveiling. Ahead of its launch in more markets, Honor has detailed nine breakthroughs of the…",
-      "source": "GSMArena",
-      "lang": "en",
-      "published": "2026-12-18T13:31:02.000Z"
-    },
-    {
-      "title": "Proton i-HEV Explained: What Makes Proton’s New Hybrid Powertrain Different?",
-      "link": "https://soyacincau.com/2026/12/18/proton-new-hybrid-ihev-explained/",
-      "excerpt": "This post is brought to you by PROTON. Self-charging hybrids are already a familiar sight on Malaysian roads, offering a practical middle ground for drivers who want lower fuel…",
-      "source": "SoyaCincau",
-      "lang": "en",
-      "published": "2026-12-18T13:30:53.000Z"
-    },
-    {
-      "title": "iPad mini (2026) teardown reveals moderately repairable design",
-      "link": "https://www.gsmarena.com/ipad_mini_2026_teardown_reveals_moderately_repairable_design_-news-75969.php",
-      "excerpt": "It’s been just over a month since Apple unveiled its iPad mini (2026) and the team over at iFixit has now shared its teardown process. It reveals a much cleaner and…",
-      "source": "GSMArena",
-      "lang": "en",
-      "published": "2026-12-18T11:01:02.000Z"
-    },
-    {
-      "title": "Why refusing TNG eWallet payments won’t help merchants avoid MDR",
-      "link": "https://soyacincau.com/2026/12/18/why-refusing-tng-ewallet-payments-wont-help-merchants-avoid-mdr/",
-      "excerpt": "Following the announcement that TNG Digital will start charging a 0.5% Merchant Discount Rate (MDR) from 1st January 2027, there seems to be some confusion among merchants about…",
-      "source": "SoyaCincau",
-      "lang": "en",
-      "published": "2026-12-18T10:39:38.000Z"
     }
   ]
 }
