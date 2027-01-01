@@ -1,11 +1,27 @@
 {
-  "generated": "2026-12-31T03:45:59.149Z",
+  "generated": "2027-01-01T03:53:01.592Z",
   "sources": [
     "Amanz",
     "SoyaCincau",
     "GSMArena"
   ],
   "bm": [
+    {
+      "title": "Honor Tablet X10 Note Dilancarkan Dengan Skrin Lebar 7.5″",
+      "link": "https://cms.amanz.my/2026593777/",
+      "excerpt": "Honor Tablet X10 Note di China dengan ia adalah sebuah tablet skrin lebar pertama keluaran mereka. Peranti hadir dengan skrin 7.5″ LCD dengan kadar segar semula 120Hz, dikuasakan…",
+      "source": "Amanz",
+      "lang": "bm",
+      "published": "2026-12-31T13:04:01.000Z"
+    },
+    {
+      "title": "Samsung Galaxy S27 Mungkin Dilancarkan 17 Februari",
+      "link": "https://cms.amanz.my/2026593769/",
+      "excerpt": "Siri Samsung Galaxy S27 mungkin akan dilancarkan pada 17 Februari 2027 menurut laporan Sammobile yang menjadikannya sedikit lebih awal berbanding siri Galaxy S26 yang dilancarkan…",
+      "source": "Amanz",
+      "lang": "bm",
+      "published": "2026-12-31T12:02:34.000Z"
+    },
     {
       "title": "Ulasan Honor Magic9 Pro Max – Kelainan Melalui ARRI",
       "link": "https://cms.amanz.my/2026593660/",
@@ -85,25 +101,81 @@
       "source": "Amanz",
       "lang": "bm",
       "published": "2026-12-29T09:34:31.000Z"
-    },
-    {
-      "title": "Megaspeed Didakwa Atas Tuduhan Jenayah Menyeludup Cip di Singapura",
-      "link": "https://cms.amanz.my/2026593600/",
-      "excerpt": "Syarikat Megaspeed kini menghadapi pertuduhan jenayah di Singapura berhubung tuduh menyeludup ratusan pelayan yang menggunakan cip Nvidia bernilai kira-kira $162 juta. Singapura…",
-      "source": "Amanz",
-      "lang": "bm",
-      "published": "2026-12-29T09:14:44.000Z"
-    },
-    {
-      "title": "Cip Grafik Intel Xe4 “Druid” Mungkin Tidak Diperkenalkan Sebagai Kad Grafik Dalam Masa Terdekat",
-      "link": "https://cms.amanz.my/2026593593/",
-      "excerpt": "Intel telah memperkenalkan siri cip pemprosesan grafik mereka sendiri pada tahun 2022 dengan pengenalan siri cip pemprosesan Intel Arc Alchemist (Intel Xe) yang diperkenalkan…",
-      "source": "Amanz",
-      "lang": "bm",
-      "published": "2026-12-29T05:05:59.000Z"
     }
   ],
   "en": [
+    {
+      "title": "Galaxy Z Fold9 S Pen return gets backed by a second report",
+      "link": "https://www.gsmarena.com/galaxy_z_fold9_s_pen_return_gets_backed_by_a_second_report-news-76131.php",
+      "excerpt": "Samsung's book-style foldables supported the S Pen from the Galaxy Z Fold3 through the Galaxy Z Fold6, before the company dropped it with the Galaxy Z Fold7 in the name of a…",
+      "source": "GSMArena",
+      "lang": "en",
+      "published": "2026-12-31T21:01:02.000Z"
+    },
+    {
+      "title": "2026 Winners and losers: Motorola",
+      "link": "https://www.gsmarena.com/2026_winners_and_losers_motorola-news-75930.php",
+      "excerpt": "Introduction Motorola is a legendary phone maker from the early days and it even handled the transition to a smartphone-dominated world better than most of its contemporaries,…",
+      "source": "GSMArena",
+      "lang": "en",
+      "published": "2026-12-31T18:33:02.000Z"
+    },
+    {
+      "title": "Galaxy Buds Active, Galaxy Studio, and Galaxy Watch Ultra2 Golf Edition leak from all angles",
+      "link": "https://www.gsmarena.com/galaxy_buds_active_galaxy_studio_and_galaxy_watch_ultra2_golf_edition_leak_from_all_angles-news-76134.php",
+      "excerpt": "Earlier this week, Samsung's Galaxy Buds Active earbuds and Galaxy Studio over-ear headphones leaked in clear images. Today, 360-degree renders of both have surfaced, showing each…",
+      "source": "GSMArena",
+      "lang": "en",
+      "published": "2026-12-31T16:01:02.000Z"
+    },
+    {
+      "title": "Honor's first wide foldable will debut at MWC 2027 with ARRI imaging",
+      "link": "https://www.gsmarena.com/honors_first_wide_foldable_will_debut_at_mwc_2027_with_arri_imaging-news-76132.php",
+      "excerpt": "Honor's first wide foldable is expected to debut in March 2027, reportedly as the Magic V7, and today Honor CEO Li Jian has confirmed where: at next year's MWC, which is taking…",
+      "source": "GSMArena",
+      "lang": "en",
+      "published": "2026-12-31T14:01:02.000Z"
+    },
+    {
+      "title": "Honor Play 90 Pro makes a silent debut with an 8,300 mAh battery",
+      "link": "https://www.gsmarena.com/honor_play_90_pro_makes_a_silent_debut_with_an_8300_mah_battery-news-76129.php",
+      "excerpt": "Honor has quietly launched the Play 80 Pro's successor in China. The new Play 90 Pro brings a larger battery and a few other upgrades over its predecessor, which debuted in April.…",
+      "source": "GSMArena",
+      "lang": "en",
+      "published": "2026-12-31T11:39:01.000Z"
+    },
+    {
+      "title": "vivo T6 Lite’s launch date and key specs revealed",
+      "link": "https://www.gsmarena.com/vivo_t6_lites_launch_date_and_key_specs_revealed-news-76128.php",
+      "excerpt": "vivo recently started to tease the T6 Lite 5G and promised to share more details on December 31. True to its word, vivo has now confirmed the phone's launch date and several key…",
+      "source": "GSMArena",
+      "lang": "en",
+      "published": "2026-12-31T10:21:02.000Z"
+    },
+    {
+      "title": "Huawei nova 17 SE to pack a 12,100 mAh battery, design revealed",
+      "link": "https://www.gsmarena.com/huawei_nova_17_se_to_pack_a_12100_mah_battery_design_revealed-news-76127.php",
+      "excerpt": "The Huawei nova 17 lineup is scheduled to launch in China on January 5. Ahead of the launch, the company has been gradually revealing details about the lineup, with its latest…",
+      "source": "GSMArena",
+      "lang": "en",
+      "published": "2026-12-31T07:30:02.000Z"
+    },
+    {
+      "title": "EVPower turns on 360kW DC Charger at SAMB Melaka",
+      "link": "https://soyacincau.com/2026/12/31/evpower-360kw-ev-dc-charger-samb-melaka/",
+      "excerpt": "There’s now a high-powered DC Charger at Syarikat Air Melaka Berhad (SAMB)’s building in Melaka. EVPower has deployed street-level DC charger points with 360kW of power capacity.…",
+      "source": "SoyaCincau",
+      "lang": "en",
+      "published": "2026-12-31T05:33:51.000Z"
+    },
+    {
+      "title": "Huawei Watch D3 review",
+      "link": "https://www.gsmarena.com/huawei_watch_d3_review-news-75790.php",
+      "excerpt": "With the Huawei Watch D3, Huawei continues to carve out a unique niche in the wearable market by pairing everyday smartwatch styling with a miniaturized, cuff-based blood pressure…",
+      "source": "GSMArena",
+      "lang": "en",
+      "published": "2026-12-31T04:02:02.000Z"
+    },
     {
       "title": "Gemini Live may soon tap through Android apps for you",
       "link": "https://www.gsmarena.com/gemini_live_may_soon_tap_through_android_apps_for_you-news-76123.php",
@@ -127,78 +199,6 @@
       "source": "GSMArena",
       "lang": "en",
       "published": "2026-12-30T21:01:02.000Z"
-    },
-    {
-      "title": "The Galaxy S28 Ultra may finally offer an upgraded telephoto camera",
-      "link": "https://www.gsmarena.com/the_galaxy_s28_ultra_may_finally_offer_an_upgraded_telephoto_camera-news-76115.php",
-      "excerpt": "Recent leaks suggest the upcoming Galaxy S27 Ultra could drop its 3x telephoto while offering only a small improvement to the 5x zoom camera. However, a new report claims Samsung…",
-      "source": "GSMArena",
-      "lang": "en",
-      "published": "2026-12-30T19:09:02.000Z"
-    },
-    {
-      "title": "Apple's titanium iPhone 20 Pro special edition could shrink a bit",
-      "link": "https://www.gsmarena.com/apples_titanium_iphone_20_pro_special_edition_could_shrink_a_bit-news-76121.php",
-      "excerpt": "Apple dropped titanium from its Pro iPhones with the 17 Pro generation and stuck with aluminum for the iPhone 18 Pro and iPhone 18 Pro Max, but the material keeps coming up for…",
-      "source": "GSMArena",
-      "lang": "en",
-      "published": "2026-12-30T17:31:02.000Z"
-    },
-    {
-      "title": "Report: Samsung will unveil the Galaxy S27 series on February 17",
-      "link": "https://www.gsmarena.com/report_samsung_will_unveil_the_galaxy_s27_series_on_february_17_-news-76116.php",
-      "excerpt": "Samsung has reportedly chosen the date for its next big (and arguably biggest of 2027) Unpacked event, and it's February 17. The event will host the new Galaxy S27 series among…",
-      "source": "GSMArena",
-      "lang": "en",
-      "published": "2026-12-30T16:01:01.000Z"
-    },
-    {
-      "title": "Honor X90 Pro Max got a Guinness World Record",
-      "link": "https://www.gsmarena.com/honor_x90_pro_max_got_a_guinness_world_record-news-76113.php",
-      "excerpt": "Honor has been teasing the X90 Pro Max ahead of its January 4 launch in China, and durability is the latest highlight. Today the company has shared that the phone now holds a…",
-      "source": "GSMArena",
-      "lang": "en",
-      "published": "2026-12-30T13:31:02.000Z"
-    },
-    {
-      "title": "HMD G55 Pro with large 7,000mAh battery launches",
-      "link": "https://www.gsmarena.com/hmd_g55_pro_with_large_7000mah_battery_launches_in_egypt-news-76110.php",
-      "excerpt": "HMD has quietly launched a new phone in Egypt – and there is another one coming. The HMD G55 Pro is being advertised by local retailers, but we can’t find it anywhere on hmd.com…",
-      "source": "GSMArena",
-      "lang": "en",
-      "published": "2026-12-30T12:13:02.000Z"
-    },
-    {
-      "title": "iQOO 16R pre-reservations go live in China",
-      "link": "https://www.gsmarena.com/iqoo_16r_prereservations_go_live_in_china-news-76111.php",
-      "excerpt": "Last week, a leak revealed the iQOO 16R's design and full specifications. Now, the company has officially teased the phone's China launch and opened pre-reservations. While iQOO…",
-      "source": "GSMArena",
-      "lang": "en",
-      "published": "2026-12-30T11:01:02.000Z"
-    },
-    {
-      "title": "Honor Tablet X10 Note is official with a 7.5 inch display and a 9,000 mAh battery",
-      "link": "https://www.gsmarena.com/honor_tablet_x10_note_is_official_with_a_75_inch_display_and_a_9000_mah_battery-news-76109.php",
-      "excerpt": "Last week, Honor confirmed that the Tablet X10 Note would go on sale by the end of the year and revealed its pricing. True to its word, the company has now started selling the…",
-      "source": "GSMArena",
-      "lang": "en",
-      "published": "2026-12-30T09:47:02.000Z"
-    },
-    {
-      "title": "Malaysia Airlines bans power banks above 100Wh from 1 January 2027",
-      "link": "https://soyacincau.com/2026/12/30/malaysia-airlines-power-bank-restriction-iata-2027/",
-      "excerpt": "If you’re planning to travel with a high-capacity power bank, you might want to check its battery capacity before heading to the airport. Malaysia Airlines has announced revised…",
-      "source": "SoyaCincau",
-      "lang": "en",
-      "published": "2026-12-30T09:26:59.000Z"
-    },
-    {
-      "title": "Honor Win3 could pair a wide flat screen with a cooling fan",
-      "link": "https://www.gsmarena.com/honor_win3_could_pair_a_wide_flat_screen_with_a_cooling_fan-news-76106.php",
-      "excerpt": "Honor's gaming line already leans hard on active cooling, with the Win2, launched a few weeks ago, packing two built-in fans. For its successor, the company may be evaluating a…",
-      "source": "GSMArena",
-      "lang": "en",
-      "published": "2026-12-30T08:42:02.000Z"
     }
   ]
 }
