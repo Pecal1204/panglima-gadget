@@ -1,11 +1,19 @@
 {
-  "generated": "2027-01-01T03:53:01.592Z",
+  "generated": "2027-01-02T03:33:45.840Z",
   "sources": [
     "Amanz",
     "SoyaCincau",
     "GSMArena"
   ],
   "bm": [
+    {
+      "title": "NSA Menamakan Tiga Algoritma Kriptografi Yang Mengandungi Kelemahan",
+      "link": "https://cms.amanz.my/2027593790/",
+      "excerpt": "Awal bulan Disember lalu, Agensi Keselamatan Negara Amerika Syarikat (NSA) menggesa peralihan segera kepada kriptografi pasca-kuantum (PQC) digunakan bagi semua sistem keselamatan…",
+      "source": "Amanz",
+      "lang": "bm",
+      "published": "2027-01-01T08:19:35.000Z"
+    },
     {
       "title": "Honor Tablet X10 Note Dilancarkan Dengan Skrin Lebar 7.5″",
       "link": "https://cms.amanz.my/2026593777/",
@@ -93,17 +101,89 @@
       "source": "Amanz",
       "lang": "bm",
       "published": "2026-12-29T09:58:32.000Z"
-    },
-    {
-      "title": "Moore Threads Perlihatkan GPU MTT S180 Dengan 96GB VRAM",
-      "link": "https://cms.amanz.my/2026593604/",
-      "excerpt": "Syarikat pengeluar kad grafik China, Moore Threads memperlihatkan GPU terkini mereka MTT S180 yang dilengkapi 96GB VRAM. Saiz memori untuk kad grafik gaming yang sangat besar…",
-      "source": "Amanz",
-      "lang": "bm",
-      "published": "2026-12-29T09:34:31.000Z"
     }
   ],
   "en": [
+    {
+      "title": "2026 Winners and losers: Xiaomi",
+      "link": "https://www.gsmarena.com/2026_winners_and_losers_xiaomi-news-75953.php",
+      "excerpt": "Xiaomi had no shortage of big moves in 2026. Its flagship phones continued to raise the bar at the premium end of the market, while Poco kept delivering impressive hardware…",
+      "source": "GSMArena",
+      "lang": "en",
+      "published": "2027-01-02T03:04:02.000Z"
+    },
+    {
+      "title": "Samsung Galaxy Z Fold9, Flip9, and TriFold2 memory options leak",
+      "link": "https://www.gsmarena.com/samsung_galaxy_z_fold9_flip9_and_trifold2_memory_options_leak-news-76145.php",
+      "excerpt": "Samsung's 2027 foldables may not bring any big surprises in the memory department. Today a tipster on X has shared the RAM and storage options for the Galaxy Z Fold9, Galaxy Z…",
+      "source": "GSMArena",
+      "lang": "en",
+      "published": "2027-01-02T00:11:02.000Z"
+    },
+    {
+      "title": "Deals: the Galaxy Z Fold8 is $300 off, while the Z Fold8 Ultra is $400 off",
+      "link": "https://www.gsmarena.com/deals_the_galaxy_z_fold8_is_300_off_while_the_z_fold8_ultra_is_400_off-news-76120.php",
+      "excerpt": "As we wave goodbye to 2026, we are preparing to welcome the first batch of 2027 flagships. Samsung is gearing up to launch the Galaxy S27 series and maybe that is why offers on…",
+      "source": "GSMArena",
+      "lang": "en",
+      "published": "2027-01-01T22:02:02.000Z"
+    },
+    {
+      "title": "Samsung Galaxy Buds On could get two new colors",
+      "link": "https://www.gsmarena.com/samsung_galaxy_buds_on_could_get_two_new_colors_for_europe-news-76143.php",
+      "excerpt": "Samsung's first clip-on earbuds, the Samsung Galaxy Buds On, launched in South Korea and the US last year in black only. That could change soon, as evidence of two additional…",
+      "source": "GSMArena",
+      "lang": "en",
+      "published": "2027-01-01T20:01:03.000Z"
+    },
+    {
+      "title": "Google Pixel 11 series prices go up across the board",
+      "link": "https://www.gsmarena.com/google_pixel_11_series_prices_go_up_across_the_board-news-76142.php",
+      "excerpt": "Google has raised the prices of its Google Pixel 11, Google Pixel 11 Pro, Google Pixel 11 Pro XL, and Google Pixel 11 Pro Fold in the US, UK, EU, and India, four months after the…",
+      "source": "GSMArena",
+      "lang": "en",
+      "published": "2027-01-01T18:01:02.000Z"
+    },
+    {
+      "title": "Redmi A8 Pro 5G gets its chipset and battery confirmed ahead of launch",
+      "link": "https://www.gsmarena.com/redmi_a8_pro_5g_gets_its_chipset_and_battery_confirmed_ahead_of_launch-news-76138.php",
+      "excerpt": "Xiaomi is launching the Redmi A8 Pro 5G in India on January 11, and today the company has confirmed two of its headline specifications: the Snapdragon 4 Gen 5 chipset and a 7,900…",
+      "source": "GSMArena",
+      "lang": "en",
+      "published": "2027-01-01T13:27:02.000Z"
+    },
+    {
+      "title": "Motorola One spotted on TENAA CMIIT, battery capacity leaked",
+      "link": "https://www.gsmarena.com/motorola_one_spotted_on_tenaa_and_cmiit_battery_capacity_leaked-news-76137.php",
+      "excerpt": "Back in November last year, a new Motorola One smartphone appeared on the Wireless Power Consortium (WPC) website, revealing support for 15W Qi wireless charging. The phone has…",
+      "source": "GSMArena",
+      "lang": "en",
+      "published": "2027-01-01T11:35:02.000Z"
+    },
+    {
+      "title": "Galaxy S27 Ultra and Galaxy S27 Pro dummy units show off Samsung's new design",
+      "link": "https://www.gsmarena.com/galaxy_s27_ultra_and_galaxy_s27_pro_dummy_units_show_off_samsungs_new_design-news-76135.php",
+      "excerpt": "Dummy units of the Galaxy S27 Ultra in White and the Galaxy S27 Pro in Black have surfaced in some live images, following the dummy units that leaked earlier. These are…",
+      "source": "GSMArena",
+      "lang": "en",
+      "published": "2027-01-01T10:35:02.000Z"
+    },
+    {
+      "title": "Huawei nova 17 and nova 17 View full specs leak",
+      "link": "https://www.gsmarena.com/huawei_nova_17_and_nova_17_view_full_specs_leak-news-76136.php",
+      "excerpt": "Huawei is launching the nova 17 series in China on January 5, and Digital Chat Station has now shared the full specifications of the standard nova 17 and the wide nova 17 View on…",
+      "source": "GSMArena",
+      "lang": "en",
+      "published": "2027-01-01T08:35:02.000Z"
+    },
+    {
+      "title": "New report points to a 10% Galaxy S27 price hike across the lineup",
+      "link": "https://www.gsmarena.com/new_report_points_to_a_10_galaxy_s27_price_hike_across_the_lineup-news-76133.php",
+      "excerpt": "We have heard this one before, more than once. Back in October, a rumor claimed the Galaxy S27 series would cost at least $95 more than its predecessors in South Korea, and…",
+      "source": "GSMArena",
+      "lang": "en",
+      "published": "2027-01-01T04:01:02.000Z"
+    },
     {
       "title": "Galaxy Z Fold9 S Pen return gets backed by a second report",
       "link": "https://www.gsmarena.com/galaxy_z_fold9_s_pen_return_gets_backed_by_a_second_report-news-76131.php",
@@ -119,86 +199,6 @@
       "source": "GSMArena",
       "lang": "en",
       "published": "2026-12-31T18:33:02.000Z"
-    },
-    {
-      "title": "Galaxy Buds Active, Galaxy Studio, and Galaxy Watch Ultra2 Golf Edition leak from all angles",
-      "link": "https://www.gsmarena.com/galaxy_buds_active_galaxy_studio_and_galaxy_watch_ultra2_golf_edition_leak_from_all_angles-news-76134.php",
-      "excerpt": "Earlier this week, Samsung's Galaxy Buds Active earbuds and Galaxy Studio over-ear headphones leaked in clear images. Today, 360-degree renders of both have surfaced, showing each…",
-      "source": "GSMArena",
-      "lang": "en",
-      "published": "2026-12-31T16:01:02.000Z"
-    },
-    {
-      "title": "Honor's first wide foldable will debut at MWC 2027 with ARRI imaging",
-      "link": "https://www.gsmarena.com/honors_first_wide_foldable_will_debut_at_mwc_2027_with_arri_imaging-news-76132.php",
-      "excerpt": "Honor's first wide foldable is expected to debut in March 2027, reportedly as the Magic V7, and today Honor CEO Li Jian has confirmed where: at next year's MWC, which is taking…",
-      "source": "GSMArena",
-      "lang": "en",
-      "published": "2026-12-31T14:01:02.000Z"
-    },
-    {
-      "title": "Honor Play 90 Pro makes a silent debut with an 8,300 mAh battery",
-      "link": "https://www.gsmarena.com/honor_play_90_pro_makes_a_silent_debut_with_an_8300_mah_battery-news-76129.php",
-      "excerpt": "Honor has quietly launched the Play 80 Pro's successor in China. The new Play 90 Pro brings a larger battery and a few other upgrades over its predecessor, which debuted in April.…",
-      "source": "GSMArena",
-      "lang": "en",
-      "published": "2026-12-31T11:39:01.000Z"
-    },
-    {
-      "title": "vivo T6 Lite’s launch date and key specs revealed",
-      "link": "https://www.gsmarena.com/vivo_t6_lites_launch_date_and_key_specs_revealed-news-76128.php",
-      "excerpt": "vivo recently started to tease the T6 Lite 5G and promised to share more details on December 31. True to its word, vivo has now confirmed the phone's launch date and several key…",
-      "source": "GSMArena",
-      "lang": "en",
-      "published": "2026-12-31T10:21:02.000Z"
-    },
-    {
-      "title": "Huawei nova 17 SE to pack a 12,100 mAh battery, design revealed",
-      "link": "https://www.gsmarena.com/huawei_nova_17_se_to_pack_a_12100_mah_battery_design_revealed-news-76127.php",
-      "excerpt": "The Huawei nova 17 lineup is scheduled to launch in China on January 5. Ahead of the launch, the company has been gradually revealing details about the lineup, with its latest…",
-      "source": "GSMArena",
-      "lang": "en",
-      "published": "2026-12-31T07:30:02.000Z"
-    },
-    {
-      "title": "EVPower turns on 360kW DC Charger at SAMB Melaka",
-      "link": "https://soyacincau.com/2026/12/31/evpower-360kw-ev-dc-charger-samb-melaka/",
-      "excerpt": "There’s now a high-powered DC Charger at Syarikat Air Melaka Berhad (SAMB)’s building in Melaka. EVPower has deployed street-level DC charger points with 360kW of power capacity.…",
-      "source": "SoyaCincau",
-      "lang": "en",
-      "published": "2026-12-31T05:33:51.000Z"
-    },
-    {
-      "title": "Huawei Watch D3 review",
-      "link": "https://www.gsmarena.com/huawei_watch_d3_review-news-75790.php",
-      "excerpt": "With the Huawei Watch D3, Huawei continues to carve out a unique niche in the wearable market by pairing everyday smartwatch styling with a miniaturized, cuff-based blood pressure…",
-      "source": "GSMArena",
-      "lang": "en",
-      "published": "2026-12-31T04:02:02.000Z"
-    },
-    {
-      "title": "Gemini Live may soon tap through Android apps for you",
-      "link": "https://www.gsmarena.com/gemini_live_may_soon_tap_through_android_apps_for_you-news-76123.php",
-      "excerpt": "Google seems to be working on a way for Gemini Live to operate the Android app on your screen while you talk to it. Today, a teardown of version 17.88 of the Google app has found…",
-      "source": "GSMArena",
-      "lang": "en",
-      "published": "2026-12-31T02:02:02.000Z"
-    },
-    {
-      "title": "Motorola Razr Flex 27 cases leak revealing an unusually low Qi2 ring",
-      "link": "https://www.gsmarena.com/motorola_razr_flex_27_cases_leak_revealing_an_unusually_low_qi2_ring-news-76125.php",
-      "excerpt": "Motorola is unveiling its first wide foldable on January 6 at CES 2027, and legendary leaker Evan Blass has now shared images of accessories for the Razr Flex 27. Alongside screen…",
-      "source": "GSMArena",
-      "lang": "en",
-      "published": "2026-12-31T00:02:01.000Z"
-    },
-    {
-      "title": "Future iPhones may get a Camera Control without touch gestures",
-      "link": "https://www.gsmarena.com/future_iphones_may_get_a_camera_control_without_touch_gestures-news-76122.php",
-      "excerpt": "A rumor from last year suggested Apple would simplify the Camera Control button on the iPhone 18 series by dropping its capacitive touch functionality and keeping only pressure…",
-      "source": "GSMArena",
-      "lang": "en",
-      "published": "2026-12-30T21:01:02.000Z"
     }
   ]
 }
